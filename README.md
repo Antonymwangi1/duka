@@ -65,33 +65,33 @@ A SaaS inventory and sales tracker built for small Kenyan shops (dukas). Duka Ma
 - All adjustments written atomically — product update + StockMovement in one transaction
 
 ### Point of Sale (POS)
-- Searchable product grid — out-of-stock items disabled
+- Searchable product grid: out of stock items disabled
 - Cart with quantity controls, stock ceiling enforcement, clear all
-- Payment methods — CASH, MPESA, CARD
+- Payment methods: CASH, MPESA, CARD
 - M-Pesa reference field (conditional on MPESA selection)
 - Discount support (owner/manager only)
 - Live change calculation with short-payment indicator
-- Atomic sale creation — stock deducted and audit trail written in one transaction
-- Receipt number generation — `DK-YYYYMMDD-XXXX`
+- Atomic sale creation: stock deducted and audit trail written in one transaction
+- Receipt number generation: `DK-YYYYMMDD-XXXX`
 - Receipt modal on successful sale
-- Product grid auto-refreshes after sale to show updated stock quantities
+- Product grid auto refreshes after sale to show updated stock quantities
 
 ### Reports
 - Daily, weekly, monthly period selector with date navigation
-- Metric cards — revenue, gross profit, COGS, transactions, discounts
+- Metric cards: revenue, gross profit, COGS, transactions, discounts
 - Top 5 products bar chart (by quantity sold)
 - Sales table for the selected period
-- Report caching in `Report` table — invalidated automatically on every new sale
-- Stale report detection (1-hour expiry) with automatic regeneration
+- Report caching in `Report` table: invalidated automatically on every new sale
+- Stale report detection (1 hour expiry) with automatic regeneration
 
 ### Staff Management
 - Owner can add cashiers and managers directly (no invite emails)
-- Owner creates credentials — name, email, phone, password, role
-- Existing email edge case handled — adds user to shop without duplicating the account
-- Remove staff — deletes `ShopUser` record only, preserves the user account
-- Role badges — OWNER, MANAGER, CASHIER with distinct colors
+- Owner creates credentials: name, email, phone, password, role
+- Existing email edge case handled: adds user to shop without duplicating the account
+- Remove staff, deletes `ShopUser` record only, preserves the user account
+- Role badges i.e OWNER, MANAGER, CASHIER with distinct colors
 - Owner cannot remove themselves or other owners
-- Staff page restricted to OWNER role — non-owners redirected to overview
+- Staff page restricted to OWNER role: non-owners redirected to overview
 
 ### Shop Settings
 - Owner can update shop name, location, phone, default low stock threshold
@@ -244,7 +244,7 @@ src/
 
 - Customer credit and prepay (milk accounts) — schema already in place
 - Supplier management — schema already in place
-- Delivery and restock logging — schema already in place
+- Delivery and restock logging, schema already in place
 - M-Pesa STK Push via Daraja API
 - Barcode scanner support on POS
 - Export reports to PDF or Excel
